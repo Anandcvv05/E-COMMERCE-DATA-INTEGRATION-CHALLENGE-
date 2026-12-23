@@ -1,0 +1,6 @@
+payment_method,total_transactions,total_attempted_amount,success_count,success_amount,failed_count,failed_amount,refunded_count,refunded_amount,pending_count,pending_amount,success_rate_pct
+UPI,38,157768.40,31,126614.30,6,19958.10,1,11196.00,0,0.00,81.58
+Net Banking,47,159334.30,40,126450.30,3,15093.00,4,17791.00,0,0.00,85.11
+Debit Card,43,181660.00,33,124582.00,6,40488.00,4,16590.00,0,0.00,76.74
+Credit Card,39,137722.40,31,102138.40,6,20689.00,2,14895.00,0,0.00,79.49
+Cash on Delivery,33,127353.60,13,59501.60,3,8296.00,5,8391.00,12,51165.00,39.39

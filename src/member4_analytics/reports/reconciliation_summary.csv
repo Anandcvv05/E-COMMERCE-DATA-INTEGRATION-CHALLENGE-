@@ -1,0 +1,12 @@
+metric,count
+Total Orders Checked,210
+Total Payments Checked,200
+Total Deliveries Checked,189
+Orders Without Payment Records,14
+Payments Without Matching Orders,4
+Order / Payment Amount Mismatches,11
+Cancelled Orders With Successful Payments,2
+Paid Orders Without Delivery Records,13
+Cancelled Orders Marked As Delivered,1
+Total Reconciliation Issues (All 6 Checks),45
+Unique Orders With >= 1 Issue,37

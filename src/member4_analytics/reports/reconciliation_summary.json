@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-23T18:00:12",
+  "database": "shopsphere_ecommerce_db",
+  "total_orders_checked": 210,
+  "total_payments_checked": 200,
+  "total_deliveries_checked": 189,
+  "issue_counts": {
+    "ISSUE_1_ORDER_WITHOUT_PAYMENT": 14,
+    "ISSUE_2_ORPHAN_PAYMENT": 4,
+    "ISSUE_3_AMOUNT_MISMATCH": 11,
+    "ISSUE_4_CANCELLED_PAID": 2,
+    "ISSUE_5_PAID_NO_DELIVERY": 13,
+    "ISSUE_6_CANCELLED_DELIVERED": 1
+  },
+  "total_reconciliation_issues": 45,
+  "unique_affected_orders": 37,
+  "member3_view_cross_check": [
+    {
+      "exception_type": "Orders Without Payment Records",
+      "exception_count": 14
+    },
+    {
+      "exception_type": "Payments Without Matching Orders",
+      "exception_count": 4
+    },
+    {
+      "exception_type": "Order / Payment Amount Mismatches",
+      "exception_count": 11
+    },
+    {
+      "exception_type": "Cancelled Orders With Success Payment",
+      "exception_count": 2
+    },
+    {
+      "exception_type": "Paid Orders Without Delivery Records",
+      "exception_count": 13
+    },
+    {
+      "exception_type": "Cancelled Orders Marked As Delivered",
+      "exception_count": 1
+    }
+  ],
+  "report_csv": "reconciliation_report.csv",
+  "summary_csv": "reconciliation_summary.csv"
+}

@@ -1,0 +1,5 @@
+payment_status,transaction_count,tx_share_pct,total_amount
+Success,148,74.00,539286.60
+Failed,24,12.00,104524.10
+Refunded,16,8.00,68863.00
+Pending,12,6.00,51165.00

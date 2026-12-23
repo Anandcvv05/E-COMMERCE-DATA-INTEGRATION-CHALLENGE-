@@ -1,0 +1,4 @@
+segment,customer_count,total_orders,total_purchase_value
+Returning (Repeat > 1 Order),49,203,813458.00
+One-Time (Single Order),2,2,5296.00
+No Orders (Inactive),9,0,0.00

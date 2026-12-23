@@ -1,0 +1,10 @@
+city,unique_customers,total_orders,gross_order_value,net_active_order_value,collected_revenue
+Delhi,7,25,162636.00,74462.00,75168.20
+Kolkata,6,31,107540.00,91050.00,84322.50
+Bengaluru,6,22,104847.00,76358.00,71862.00
+Chennai,6,23,101047.00,82155.00,57049.10
+Hyderabad,7,30,99780.00,79892.00,62885.50
+Mumbai,6,27,89303.00,51818.00,60212.00
+Ahmedabad,6,22,81201.00,76109.00,56946.10
+Pune,6,23,65806.00,56063.00,46719.00
+Unknown / Missing City,1,7,17886.00,17886.00,17726.20

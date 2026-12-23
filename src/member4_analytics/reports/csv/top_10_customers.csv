@@ -1,0 +1,11 @@
+customer_id,customer_name,city,total_orders,total_purchase_value,total_paid_amount
+CUST042,Nikhil Sharma,Delhi,3,43491.00,21495.00
+CUST026,Siddharth Singh,Delhi,11,38873.00,23586.20
+CUST011,Divya Singh,Hyderabad,11,38074.00,25735.10
+CUST016,Vikram Iyer,Bengaluru,11,34676.00,23985.00
+CUST006,Varun Sharma,Kolkata,11,33982.00,26226.10
+CUST046,Karan Iyer,Kolkata,10,33475.00,30707.30
+CUST036,Manish Sharma,Chennai,12,32975.00,20363.10
+CUST041,Kavya Singh,Mumbai,10,30781.00,30781.00
+CUST021,Isha Sharma,Pune,12,30076.00,18985.00
+CUST001,Priya Iyer,Mumbai,8,29084.00,20788.00
