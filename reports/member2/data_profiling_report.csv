@@ -1,0 +1,9 @@
+Dataset,Total Records,Total Columns,Missing Values,Duplicate Rows
+Unified Orders,220,11,128,0
+Website Orders,120,7,2,5
+Mobile Orders,100,7,2,5
+Customers,60,6,2,0
+Products,20,6,0,0
+Product Mapping,20,4,0,0
+Payments,200,6,0,0
+Deliveries,189,6,97,0

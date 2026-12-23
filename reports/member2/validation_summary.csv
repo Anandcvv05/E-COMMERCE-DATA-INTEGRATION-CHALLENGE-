@@ -1,0 +1,12 @@
+Validation Check,Count
+Total Orders,220
+Invalid Customer References,5
+Invalid Product References,2
+Invalid Product Mappings,1
+Invalid Order Amounts,1
+Missing Payment Records,34
+Payment Mismatches,11
+Missing Delivery Records,40
+Orphan Payments,14
+Ambiguous Payments,10
+Ambiguous Deliveries,9

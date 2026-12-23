@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Wireless Bluetooth Headphones,Electronics,SoundCore,2499.0,15
+PROD102,Smart Fitness Watch,Electronics,FitPulse,4999.0,8
+PROD103,Mechanical Gaming Keyboard,Electronics,KeyForge,3499.0,42
+PROD104,USB-C Fast Charger 65W,Electronics,VoltMax,1299.0,120
+PROD105,Cotton Crew Neck T-Shirt,Fashion,UrbanWear,599.0,10
+PROD106,Slim Fit Denim Jeans,Fashion,DenimCo,1899.0,65
+PROD107,Running Sports Shoes,Footwear,StridePro,3299.0,12
+PROD108,Leather Casual Loafers,Footwear,WalkCraft,2799.0,35
+PROD109,Stainless Steel Water Bottle,Home & Kitchen,HydroPure,799.0,90
+PROD110,Non-Stick Cookware Set,Home & Kitchen,ChefMate,3999.0,22
+PROD111,Electric Kettle 1.5L,Home & Kitchen,BrewEase,1499.0,5
+PROD112,Ergonomic Laptop Stand,Accessories,DeskLift,1199.0,55
+PROD113,Waterproof Laptop Backpack,Accessories,PackSmart,2199.0,40
+PROD114,Polarized Sunglasses,Accessories,SunShade,999.0,75
+PROD115,Organic Green Tea 250g,Grocery,LeafPure,449.0,110
+PROD116,Cold Pressed Olive Oil 1L,Grocery,MedHarvest,1099.0,30
+PROD117,Vitamin C Face Serum,Beauty,GlowLab,699.0,14
+PROD118,Matte Liquid Lipstick,Beauty,ColorVibe,499.0,85
+PROD119,Yoga Mat Anti-Slip 6mm,Sports,ZenFlex,1399.0,18
+PROD120,Adjustable Dumbbell Set,Sports,IronCore,5499.0,7

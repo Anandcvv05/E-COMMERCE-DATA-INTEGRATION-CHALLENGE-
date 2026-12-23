@@ -1,0 +1,6 @@
+unified_order_id,source_order_id,source_system,customer_id,customer_mobile_raw,product_id,source_product_code,order_date,quantity,unit_price,order_status
+ORD0028,WEB1028,Website,,,PROD105,PROD105,,2,599.0,Shipped
+ORD0074,WEB1074,Website,,,PROD103,PROD103,,2,3499.0,Delivered
+ORD0142,MOB2022,Mobile,,,PROD109,ITEM509,,2,799.0,Delivered
+ORD0164,MOB2044,Mobile,,9999900000.0,PROD117,ITEM517,,1,699.0,Delivered
+ORD0187,MOB2067,Mobile,,,PROD109,ITEM509,2026-11-02,1,799.0,Delivered
