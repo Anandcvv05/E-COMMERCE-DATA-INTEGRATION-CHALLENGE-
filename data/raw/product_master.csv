@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD101,Wireless Bluetooth Headphones,Electronics,SoundCore,2499.00,15
+PROD102,Smart Fitness Watch,Electronics,FitPulse,4999.00,8
+PROD103,Mechanical Gaming Keyboard,Electronics,KeyForge,3499.00,42
+PROD104,USB-C Fast Charger 65W,Electronics,VoltMax,1299.00,120
+PROD105,Cotton Crew Neck T-Shirt,Fashion,UrbanWear,599.00,10
+PROD106,Slim Fit Denim Jeans,Fashion,DenimCo,1899.00,65
+PROD107,Running Sports Shoes,Footwear,StridePro,3299.00,12
+PROD108,Leather Casual Loafers,Footwear,WalkCraft,2799.00,35
+PROD109,Stainless Steel Water Bottle,Home & Kitchen,HydroPure,799.00,90
+PROD110,Non-Stick Cookware Set,Home & Kitchen,ChefMate,3999.00,22
+PROD111,Electric Kettle 1.5L,Home & Kitchen,BrewEase,1499.00,5
+PROD112,Ergonomic Laptop Stand,Accessories,DeskLift,1199.00,55
+PROD113,Waterproof Laptop Backpack,Accessories,PackSmart,2199.00,40
+PROD114,Polarized Sunglasses,Accessories,SunShade,999.00,75
+PROD115,Organic Green Tea 250g,Grocery,LeafPure,449.00,110
+PROD116,Cold Pressed Olive Oil 1L,Grocery,MedHarvest,1099.00,30
+PROD117,Vitamin C Face Serum,Beauty,GlowLab,699.00,14
+PROD118,Matte Liquid Lipstick,Beauty,ColorVibe,499.00,85
+PROD119,Yoga Mat Anti-Slip 6mm,Sports,ZenFlex,1399.00,18
+PROD120,Adjustable Dumbbell Set,Sports,IronCore,5499.00,7

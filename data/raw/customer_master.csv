@@ -1,0 +1,61 @@
+customer_id,customer_name,email,mobile_number,city,registration_date
+CUST001,Priya Iyer,priya.iyer1@example.com,+91 9876500137,Mumbai,11/01/2025
+CUST002,Karan Singh,karan.singh2@example.com,09876500274,Delhi,17-01-2025
+CUST003,Pooja Sharma,pooja.sharma3@example.com,919876500411,Hyderabad,01/23/2025
+CUST004,Siddharth Iyer,siddharth.iyer4@example.com,9876500548,Chennai,2025-01-29
+CUST005,Meera Singh,meera.singh5@example.com,+91-9876500685,Pune,04/02/2025
+CUST006,Varun Sharma,varun.sharma6@example.com,+91 9876500822,Kolkata,10-02-2025
+CUST007,Shreya Iyer,shreya.iyer7@example.com,09876500959,Ahmedabad,02/16/2025
+CUST008,Rohan Singh,rohan.singh8@example.com,919876501096,Bengaluru,2025-02-22
+CUST009,Sneha Sharma,sneha.sharma9@example.com,9876501233,Mumbai,28/02/2025
+CUST010,Aditya Iyer,aditya.iyer10@example.com,+91-9876501370,Delhi,06-03-2025
+CUST011,Divya Singh,divya.singh11@example.com,+91 9876501507,Hyderabad,03/12/2025
+CUST012,Arjun Sharma,arjun.sharma12@example.com,09876501644,Chennai,2025-03-18
+CUST013,Riya Iyer,riya.iyer13@example.com,919876501781,Pune,24/03/2025
+CUST014,Manish Singh,manish.singh14@example.com,9876501918,Kolkata,30-03-2025
+CUST015,Ananya Sharma,ananya.sharma15@example.com,+91-9876502055,Ahmedabad,04/05/2025
+CUST016,Vikram Iyer,vikram.iyer16@example.com,+91 9876502192,Bengaluru,2025-04-11
+CUST017,Neha Singh,neha.singh17@example.com,09876502329,Mumbai,17/04/2025
+CUST018,Rahul Sharma,rahul.sharma18@example.com,919876502466,Delhi,23-04-2025
+CUST019,Kavya Iyer,,9876502603,Hyderabad,04/29/2025
+CUST020,Nikhil Singh,nikhil.singh20@example.com,+91-9876502740,Chennai,2025-05-05
+CUST021,Isha Sharma,isha.sharma21@example.com,+91 9876502877,Pune,11/05/2025
+CUST022,Aarav Iyer,aarav.iyer22@example.com,09876503014,Kolkata,17-05-2025
+CUST023,Priya Singh,priya.singh23@example.com,919876503151,Ahmedabad,05/23/2025
+CUST024,Karan Sharma,karan.sharma24@example.com,9876503288,Bengaluru,2025-05-29
+CUST025,Pooja Iyer,pooja.iyer25@example.com,+91-9876503425,Mumbai,04/06/2025
+CUST026,Siddharth Singh,siddharth.singh26@example.com,+91 9876503562,Delhi,10-06-2025
+CUST027,Meera Sharma,meera.sharma27@example.com,09876503699,Hyderabad,06/16/2025
+CUST028,Varun Iyer,varun.iyer28@example.com,919876503836,Chennai,2025-06-22
+CUST029,Shreya Singh,shreya.singh29@example.com,9876503973,Pune,28/06/2025
+CUST030,Rohan Sharma,rohan.sharma30@example.com,+91-9876504110,Kolkata,04-07-2025
+CUST031,Sneha Iyer,sneha.iyer31@example.com,+91 9876504247,Ahmedabad,07/10/2025
+CUST032,Aditya Singh,aditya.singh32@example.com,09876504384,Bengaluru,2025-07-16
+CUST033,Divya Sharma,divya.sharma33@example.com,919876504521,,22/07/2025
+CUST034,Arjun Iyer,arjun.iyer34@example.com,9876504658,Delhi,28-07-2025
+CUST035,Riya Singh,riya.singh35@example.com,+91-9876504795,Hyderabad,08/03/2025
+CUST036,Manish Sharma,manish.sharma36@example.com,+91 9876504932,Chennai,2025-08-09
+CUST037,Ananya Iyer,ananya.iyer37@example.com,09876505069,Pune,15/08/2025
+CUST038,Vikram Singh,vikram.singh38@example.com,919876505206,Kolkata,21-08-2025
+CUST039,Neha Sharma,neha.sharma39@example.com,9876505343,Ahmedabad,08/27/2025
+CUST040,Rahul Iyer,rahul.iyer40@example.com,+91-9876505480,Bengaluru,2025-09-02
+CUST041,Kavya Singh,kavya.singh41@example.com,+91 9876505617,Mumbai,08/09/2025
+CUST042,Nikhil Sharma,nikhil.sharma42@example.com,09876505754,Delhi,14-09-2025
+CUST043,Isha Iyer,isha.iyer43@example.com,919876505891,Hyderabad,09/20/2025
+CUST044,Aarav Singh,aarav.singh44@example.com,9876506028,Chennai,2025-09-26
+CUST045,Priya Sharma,priya.sharma45@example.com,+91-9876506165,Pune,02/10/2025
+CUST046,Karan Iyer,karan.iyer46@example.com,+91 9876506302,Kolkata,08-10-2025
+CUST047,Pooja Singh,pooja.singh47@example.com,09876506439,Ahmedabad,10/14/2025
+CUST048,Siddharth Sharma,siddharth.sharma48@example.com,919876506576,Bengaluru,2025-10-20
+CUST049,Meera Iyer,meera.iyer49@example.com,9876506713,Mumbai,26/10/2025
+CUST050,Varun Singh,varun.singh50@example.com,+91-9876506850,Delhi,01-11-2025
+CUST051,Shreya Sharma,shreya.sharma51@example.com,+91 9876506987,Hyderabad,11/07/2025
+CUST052,Rohan Iyer,rohan.iyer52@example.com,09876507124,Chennai,2025-11-13
+CUST053,Sneha Singh,sneha.singh53@example.com,919876507261,Pune,19/11/2025
+CUST054,Aditya Sharma,aditya.sharma54@example.com,9876507398,Kolkata,25-11-2025
+CUST055,Divya Iyer,divya.iyer55@example.com,+91-9876507535,Ahmedabad,12/01/2025
+CUST056,Pooja Sharma,pooja.sharma3@example.com,919876500411,Hyderabad,01/23/2025
+CUST057,Rohan Singh,rohan.singh8@example.com,9876501096,Bengaluru,2025-02-22
+CUST058,Ananya Sharma,ananya.sharma15@example.com,+91-9876502055,Ahmedabad,04/05/2025
+CUST059,Siddharth Singh,siddharth.singh26@example.com,+91 9876503562,Delhi,10-06-2025
+CUST060,Kavya Singh,kavya.singh41@example.com,09876505617,Mumbai,08/09/2025
