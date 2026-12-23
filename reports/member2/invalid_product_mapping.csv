@@ -1,0 +1,2 @@
+unified_order_id,source_order_id,source_system,customer_id,customer_mobile_raw,product_id,source_product_code,order_date,quantity,unit_price,order_status
+ORD0178,MOB2058,Mobile,CUST016,9876502192.0,,ITEM999,,2,2199.0,Shipped

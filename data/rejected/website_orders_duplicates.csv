@@ -1,0 +1,6 @@
+website_order_id,customer_id,product_id,order_date,quantity,unit_price,order_status
+WEB1005,CUST036,PROD116,29/08/2026,1,1099.00,Delivered
+WEB1020,CUST041,PROD101,2026-08-23,3,2499.00,Delivered
+WEB1038,CUST017,PROD115,26-09-2026,1,449.00,Shipped
+WEB1053,CUST022,PROD120,24/10/2026,1,5499.00,Shipped
+WEB1092,CUST045,PROD117,2026-11-22,1,699.00,Confirmed

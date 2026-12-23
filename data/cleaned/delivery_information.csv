@@ -1,0 +1,190 @@
+delivery_id,order_reference,courier_partner,dispatch_date,delivery_date,delivery_status
+DEL4001,WEB1001,Xpressbees,2026-07-30,2026-08-02,Delivered
+DEL4002,WEB1002,Delhivery,,,Pending
+DEL4003,WEB1003,Delhivery,,,Delivered
+DEL4004,WEB1004,Xpressbees,,,Pending
+DEL4005,WEB1006,Ecom Express,,,In Transit
+DEL4006,WEB1007,Xpressbees,,,Cancelled
+DEL4007,WEB1008,Delhivery,,,Delivered
+DEL4008,WEB1009,Xpressbees,2026-09-27,,In Transit
+DEL4009,WEB1010,Delhivery,,2026-09-29,Delivered
+DEL4010,WEB1011,Delhivery,,,Cancelled
+DEL4011,WEB1012,Ecom Express,,,Delivered
+DEL4012,WEB1013,Ecom Express,2026-11-16,,Returned
+DEL4013,WEB1014,DTDC,,,Delivered
+DEL4014,WEB1016,Ecom Express,,,Delivered
+DEL4015,WEB1017,Xpressbees,2026-07-22,,Cancelled
+DEL4016,WEB1018,Delhivery,,,Delivered
+DEL4017,WEB1019,Ecom Express,,2026-07-10,Delivered
+DEL4018,WEB1020,Xpressbees,,,Delivered
+DEL4019,WEB1021,Ecom Express,2026-07-20,2026-07-24,Delivered
+DEL4020,WEB1022,Ecom Express,,,Delivered
+DEL4021,WEB1023,Delhivery,,,Delivered
+DEL4022,WEB1024,Ecom Express,,,Cancelled
+DEL4023,WEB1026,BlueDart,,,In Transit
+DEL4024,WEB1027,Delhivery,,,Cancelled
+DEL4025,WEB1028,Ecom Express,,,In Transit
+DEL4026,WEB1029,Xpressbees,2026-09-03,2026-09-07,Delivered
+DEL4027,WEB1030,Xpressbees,,,Delivered
+DEL4028,WEB1031,DTDC,,,Pending
+DEL4029,WEB1032,BlueDart,,,In Transit
+DEL4030,WEB1033,Ecom Express,2026-08-11,2026-08-15,Delivered
+DEL4031,WEB1034,BlueDart,,,Delivered
+DEL4032,WEB1036,Xpressbees,,,Delivered
+DEL4033,WEB1037,DTDC,2026-11-16,2026-11-19,Delivered
+DEL4034,WEB1038,Xpressbees,,,In Transit
+DEL4035,WEB1039,DTDC,,,Pending
+DEL4036,WEB1040,Delhivery,,,Delivered
+DEL4037,WEB1041,Xpressbees,2026-07-29,,Cancelled
+DEL4038,WEB1042,DTDC,,,In Transit
+DEL4039,WEB1043,Delhivery,,,Delivered
+DEL4040,WEB1044,BlueDart,,,Pending
+DEL4041,WEB1046,DTDC,,,Pending
+DEL4042,WEB1047,Ecom Express,,,Returned
+DEL4043,WEB1048,BlueDart,,,Pending
+DEL4044,WEB1049,Xpressbees,2026-10-31,,In Transit
+DEL4045,WEB1050,DTDC,,2026-10-22,Returned
+DEL4046,WEB1051,Delhivery,,,Delivered
+DEL4047,WEB1052,DTDC,,,Cancelled
+DEL4048,WEB1053,DTDC,2026-10-25,,In Transit
+DEL4049,WEB1054,Ecom Express,,,Pending
+DEL4050,WEB1056,Delhivery,,,Delivered
+DEL4051,WEB1057,Delhivery,2026-07-17,,Pending
+DEL4052,WEB1058,Xpressbees,,,Pending
+DEL4053,WEB1059,DTDC,,2026-04-09,Delivered
+DEL4054,WEB1060,Delhivery,,,Delivered
+DEL4055,WEB1061,Ecom Express,2026-11-25,,In Transit
+DEL4056,WEB1062,DTDC,,,In Transit
+DEL4057,WEB1063,DTDC,,,Delivered
+DEL4058,WEB1064,Ecom Express,,,Cancelled
+DEL4059,WEB1066,BlueDart,,,In Transit
+DEL4060,WEB1067,Delhivery,,,Pending
+DEL4061,WEB1068,Delhivery,,,Delivered
+DEL4062,WEB1069,Xpressbees,2026-07-21,,Cancelled
+DEL4063,WEB1070,DTDC,,,Pending
+DEL4064,WEB1071,BlueDart,,,Returned
+DEL4065,WEB1072,Ecom Express,,,Delivered
+DEL4066,WEB1073,DTDC,2026-11-02,,Cancelled
+DEL4067,WEB1074,Xpressbees,,,Delivered
+DEL4068,WEB1076,Ecom Express,,,Delivered
+DEL4069,WEB1077,DTDC,2026-11-21,,In Transit
+DEL4070,WEB1078,Xpressbees,,2026-09-19,Returned
+DEL4071,WEB1079,Ecom Express,,2026-01-12,Delivered
+DEL4072,WEB1080,BlueDart,,,Delivered
+DEL4073,WEB1081,Ecom Express,2026-11-07,,Pending
+DEL4074,WEB1082,BlueDart,,,Cancelled
+DEL4075,WEB1083,Xpressbees,,,Delivered
+DEL4076,WEB1084,Xpressbees,,,Pending
+DEL4077,WEB1086,Delhivery,,,Delivered
+DEL4078,WEB1087,Ecom Express,,,Returned
+DEL4079,WEB1088,DTDC,,,In Transit
+DEL4080,WEB1089,Ecom Express,2026-10-11,2026-10-13,Delivered
+DEL4081,WEB1090,Delhivery,,,In Transit
+DEL4082,WEB1091,BlueDart,,,Delivered
+DEL4083,WEB1092,DTDC,,,Pending
+DEL4084,WEB1093,Ecom Express,2026-08-25,,Pending
+DEL4085,WEB1094,BlueDart,,,Cancelled
+DEL4086,WEB1096,BlueDart,,,Delivered
+DEL4087,WEB1097,Xpressbees,2026-11-14,2026-11-17,Delivered
+DEL4088,WEB1098,Ecom Express,,2026-11-24,Returned
+DEL4089,WEB1099,Ecom Express,,,In Transit
+DEL4090,WEB1100,DTDC,,,In Transit
+DEL4091,WEB1101,Xpressbees,2026-08-24,,In Transit
+DEL4092,WEB1102,Ecom Express,,,In Transit
+DEL4093,WEB1103,Xpressbees,,,Delivered
+DEL4094,WEB1104,Ecom Express,,,Pending
+DEL4095,WEB1106,BlueDart,,,Delivered
+DEL4096,WEB1107,Xpressbees,,,Returned
+DEL4097,WEB1108,Ecom Express,,,Cancelled
+DEL4098,WEB1109,DTDC,2026-11-28,2026-11-30,Delivered
+DEL4099,WEB1110,DTDC,,,Delivered
+DEL4100,WEB1111,Ecom Express,,,In Transit
+DEL4101,WEB1112,Ecom Express,,,Delivered
+DEL4102,WEB1113,DTDC,2026-11-22,,Returned
+DEL4103,WEB1114,BlueDart,,,Cancelled
+DEL4104,MOB2001,DTDC,,,Cancelled
+DEL4105,MOB2002,Xpressbees,2026-09-03,,In Transit
+DEL4106,MOB2003,DTDC,,,Cancelled
+DEL4107,MOB2004,BlueDart,,,In Transit
+DEL4108,MOB2005,Ecom Express,,,In Transit
+DEL4109,MOB2006,DTDC,2026-08-29,,Pending
+DEL4110,MOB2007,Delhivery,,,In Transit
+DEL4111,MOB2008,BlueDart,,,Delivered
+DEL4112,MOB2009,BlueDart,,,Delivered
+DEL4113,MOB2011,Xpressbees,,,In Transit
+DEL4114,MOB2012,BlueDart,,,Pending
+DEL4115,MOB2013,BlueDart,,,Delivered
+DEL4116,MOB2014,Delhivery,2026-09-20,2026-09-23,Delivered
+DEL4117,MOB2015,Xpressbees,,,Delivered
+DEL4118,MOB2016,BlueDart,,,In Transit
+DEL4119,MOB2017,Xpressbees,,,Delivered
+DEL4120,MOB2018,Xpressbees,2026-11-16,2026-11-19,Delivered
+DEL4121,MOB2019,Delhivery,,,Delivered
+DEL4122,MOB2021,Delhivery,,,Cancelled
+DEL4123,MOB2022,Xpressbees,2026-11-08,2026-11-10,Delivered
+DEL4124,MOB2023,DTDC,,,Delivered
+DEL4125,MOB2024,Delhivery,,,In Transit
+DEL4126,MOB2025,Xpressbees,,,Delivered
+DEL4127,MOB2026,Delhivery,2026-08-15,2026-08-17,Delivered
+DEL4128,MOB2027,BlueDart,,,Cancelled
+DEL4129,MOB2028,Delhivery,,,In Transit
+DEL4130,MOB2029,BlueDart,,,Delivered
+DEL4131,MOB2031,Delhivery,,,Delivered
+DEL4132,MOB2032,BlueDart,,,Pending
+DEL4133,MOB2033,Delhivery,,,Delivered
+DEL4134,MOB2034,BlueDart,2026-09-25,,Cancelled
+DEL4135,MOB2035,Delhivery,,,In Transit
+DEL4136,MOB2036,Ecom Express,,,Pending
+DEL4137,MOB2037,Xpressbees,,,Delivered
+DEL4138,MOB2038,BlueDart,2026-07-20,2026-07-25,Delivered
+DEL4139,MOB2039,Ecom Express,,,Delivered
+DEL4140,MOB2041,Xpressbees,,,Delivered
+DEL4141,MOB2042,Ecom Express,2026-07-29,,In Transit
+DEL4142,MOB2043,Xpressbees,,,Pending
+DEL4143,MOB2044,Delhivery,,2026-05-09,Delivered
+DEL4144,MOB2045,Xpressbees,,,Delivered
+DEL4145,MOB2046,Ecom Express,2026-11-22,,In Transit
+DEL4146,MOB2047,BlueDart,,,Cancelled
+DEL4147,MOB2048,BlueDart,,,Cancelled
+DEL4148,MOB2049,Ecom Express,,,Cancelled
+DEL4149,MOB2051,Ecom Express,,,In Transit
+DEL4150,MOB2052,Ecom Express,,,Delivered
+DEL4151,MOB2053,Ecom Express,,,Pending
+DEL4152,MOB2054,Ecom Express,2026-09-13,,In Transit
+DEL4153,MOB2055,BlueDart,,,Pending
+DEL4154,MOB2056,BlueDart,,,Delivered
+DEL4155,MOB2057,Xpressbees,,,In Transit
+DEL4156,MOB2058,Delhivery,2026-10-16,,In Transit
+DEL4157,MOB2059,BlueDart,,,Pending
+DEL4158,MOB2061,Delhivery,,,Pending
+DEL4159,MOB2062,DTDC,2026-11-26,2026-11-30,Delivered
+DEL4160,MOB2063,Ecom Express,,,Delivered
+DEL4161,MOB2064,Ecom Express,,,Delivered
+DEL4162,MOB2065,BlueDart,,,Cancelled
+DEL4163,MOB2066,BlueDart,2026-11-03,,In Transit
+DEL4164,MOB2067,Xpressbees,,,Delivered
+DEL4165,MOB2068,Ecom Express,,,In Transit
+DEL4166,MOB2069,Ecom Express,,2026-02-11,Returned
+DEL4167,MOB2071,Delhivery,,,Pending
+DEL4168,MOB2072,Ecom Express,,,Cancelled
+DEL4169,MOB2073,DTDC,,,In Transit
+DEL4170,MOB2074,Ecom Express,2026-09-23,2026-09-28,Delivered
+DEL4171,MOB2075,Ecom Express,,,In Transit
+DEL4172,MOB2076,BlueDart,,,Cancelled
+DEL4173,MOB2077,DTDC,,,Delivered
+DEL4174,MOB2078,DTDC,2026-07-15,,In Transit
+DEL4175,MOB2079,DTDC,,,Pending
+DEL4176,MOB2081,DTDC,,,In Transit
+DEL4177,MOB2082,Delhivery,2026-08-03,2026-08-08,Delivered
+DEL4178,MOB2083,BlueDart,,,Delivered
+DEL4179,MOB2084,BlueDart,,,In Transit
+DEL4180,MOB2085,BlueDart,,2026-04-08,Returned
+DEL4181,MOB2086,Ecom Express,2026-07-29,,Pending
+DEL4182,MOB2087,BlueDart,,,Delivered
+DEL4183,MOB2088,Delhivery,,,Returned
+DEL4184,MOB2089,Xpressbees,,,Delivered
+DEL4185,MOB2091,Xpressbees,,,Delivered
+DEL4186,MOB2092,BlueDart,,2026-06-08,Delivered
+DEL4187,MOB2093,DTDC,,,Delivered
+DEL4188,MOB2094,BlueDart,2026-10-04,2026-10-08,Delivered
+DEL4189,MOB2095,Xpressbees,,,Cancelled

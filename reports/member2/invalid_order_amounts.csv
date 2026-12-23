@@ -1,0 +1,2 @@
+unified_order_id,source_order_id,source_system,customer_id,customer_mobile_raw,product_id,source_product_code,order_date,quantity,unit_price,order_status,order_amount
+ORD0088,WEB1088,Website,CUST017,,PROD105,PROD105,,-1,599.0,Shipped,-599.0

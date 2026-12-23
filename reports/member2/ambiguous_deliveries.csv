@@ -1,0 +1,10 @@
+delivery_id,order_reference,courier_partner,dispatch_date,delivery_date,delivery_status,unified_order_id
+DEL4018,WEB1020,Xpressbees,,,Delivered,
+DEL4034,WEB1038,Xpressbees,,,In Transit,
+DEL4048,WEB1053,DTDC,2026-10-25,,In Transit,
+DEL4083,WEB1092,DTDC,,,Pending,
+DEL4107,MOB2004,BlueDart,,,In Transit,
+DEL4121,MOB2019,Delhivery,,,Delivered,
+DEL4141,MOB2042,Ecom Express,2026-07-29,,In Transit,
+DEL4158,MOB2061,Delhivery,,,Pending,
+DEL4178,MOB2083,BlueDart,,,Delivered,
