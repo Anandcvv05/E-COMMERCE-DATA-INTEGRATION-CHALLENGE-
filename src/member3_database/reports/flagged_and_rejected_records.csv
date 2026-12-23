@@ -1,0 +1,23 @@
+table,record_id,issue_type,details
+Orders,ORD0116,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=WEB1005
+Orders,ORD0117,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=WEB1020
+Orders,ORD0118,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=WEB1038
+Orders,ORD0119,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=WEB1053
+Orders,ORD0120,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=WEB1092
+Orders,ORD0216,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=MOB2004
+Orders,ORD0217,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=MOB2019
+Orders,ORD0218,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=MOB2042
+Orders,ORD0219,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=MOB2061
+Orders,ORD0220,REJECTED_DUPLICATE_SOURCE_ORDER_ID,Duplicate source_order_id=MOB2083
+Orders,ORD0028,FLAGGED_MISSING_CUSTOMER_ID,"source_order_id=WEB1028, mobile_raw=None"
+Order_Items,OI-ORD0063-1,FLAGGED_INVALID_PRODUCT_FK,"order_id=ORD0063, unknown product_id=PROD999 set to NULL (source_product_code=PROD999 preserved)"
+Orders,ORD0074,FLAGGED_MISSING_CUSTOMER_ID,"source_order_id=WEB1074, mobile_raw=None"
+Order_Items,OI-ORD0088-1,FLAGGED_NON_POSITIVE_QUANTITY,"order_id=ORD0088, source_order_id=WEB1088, quantity=-1 preserved for reporting"
+Orders,ORD0142,FLAGGED_MISSING_CUSTOMER_ID,"source_order_id=MOB2022, mobile_raw=None"
+Orders,ORD0164,FLAGGED_MISSING_CUSTOMER_ID,"source_order_id=MOB2044, mobile_raw=9999900000"
+Order_Items,OI-ORD0178-1,FLAGGED_UNMAPPED_PRODUCT_ID,"order_id=ORD0178, source_product_code=ITEM999, product_id is NULL"
+Orders,ORD0187,FLAGGED_MISSING_CUSTOMER_ID,"source_order_id=MOB2067, mobile_raw=None"
+Payments,PAY3197,FLAGGED_ORPHAN_PAYMENT,order_reference=WEB9991 has no matching Order; preserved with order_id=NULL
+Payments,PAY3198,FLAGGED_ORPHAN_PAYMENT,order_reference=WEB9992 has no matching Order; preserved with order_id=NULL
+Payments,PAY3199,FLAGGED_ORPHAN_PAYMENT,order_reference=WEB9993 has no matching Order; preserved with order_id=NULL
+Payments,PAY3200,FLAGGED_ORPHAN_PAYMENT,order_reference=WEB9994 has no matching Order; preserved with order_id=NULL

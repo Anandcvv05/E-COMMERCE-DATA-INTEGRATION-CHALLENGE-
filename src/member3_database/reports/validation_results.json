@@ -1,0 +1,94 @@
+{
+  "mysql_version": "8.0.46",
+  "database": "shopsphere_ecommerce_db",
+  "checked_at": "2026-12-23 11:29:40",
+  "table_counts": {
+    "Customers": 60,
+    "Products": 20,
+    "Orders": 210,
+    "Order_Items": 210,
+    "Payments": 200,
+    "Deliveries": 189
+  },
+  "duplicate_pk_violations": 0,
+  "invalid_customer_fks": 0,
+  "invalid_product_fks": 0,
+  "missing_customer_orders": 5,
+  "unmapped_product_items": 2,
+  "orphan_payments": 4,
+  "orphan_deliveries": 0,
+  "payment_amount_mismatches": 11,
+  "recon_summary": [
+    {
+      "exception_type": "Orders Without Payment Records",
+      "exception_count": 14
+    },
+    {
+      "exception_type": "Payments Without Matching Orders",
+      "exception_count": 4
+    },
+    {
+      "exception_type": "Order / Payment Amount Mismatches",
+      "exception_count": 11
+    },
+    {
+      "exception_type": "Cancelled Orders With Success Payment",
+      "exception_count": 2
+    },
+    {
+      "exception_type": "Paid Orders Without Delivery Records",
+      "exception_count": 13
+    },
+    {
+      "exception_type": "Cancelled Orders Marked As Delivered",
+      "exception_count": 1
+    }
+  ],
+  "views_tested": 24,
+  "views_failed": 0,
+  "kpi_orders": {
+    "total_orders": "210",
+    "distinct_known_customers": "51",
+    "orders_missing_customer": "5",
+    "website_orders": "115",
+    "mobile_orders": "95",
+    "confirmed_orders": "31",
+    "shipped_orders": "49",
+    "delivered_orders": "85",
+    "cancelled_orders": "30",
+    "returned_orders": "15"
+  },
+  "kpi_revenue": {
+    "gross_valid_order_value": "830046.00",
+    "net_active_order_value": "605793.00",
+    "collected_matched_revenue": "532890.60",
+    "orphan_unmatched_success_payments": "6396.00",
+    "total_success_payments_all": "539286.60",
+    "refunded_amount": "68863.00",
+    "flagged_negative_item_amount": "-599.00"
+  },
+  "channel_sales": [
+    {
+      "source_system": "Website",
+      "total_orders": "115",
+      "active_orders": "89",
+      "total_units_sold": "264",
+      "gross_order_value": "567938.00",
+      "net_active_order_value": "399449.00",
+      "collected_revenue": "348279.80",
+      "avg_order_value": "4938.59",
+      "gross_value_share_pct": "68.42"
+    },
+    {
+      "source_system": "Mobile",
+      "total_orders": "95",
+      "active_orders": "76",
+      "total_units_sold": "192",
+      "gross_order_value": "262108.00",
+      "net_active_order_value": "206344.00",
+      "collected_revenue": "184610.80",
+      "avg_order_value": "2759.03",
+      "gross_value_share_pct": "31.58"
+    }
+  ]
+}
