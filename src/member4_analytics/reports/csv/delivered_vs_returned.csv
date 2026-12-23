@@ -1,0 +1,5 @@
+metric_source,status_label,record_count,pct_of_compared
+Orders Table (order_status),Delivered,85,85.00
+Orders Table (order_status),Returned,15,15.00
+Deliveries Table (delivery_status),Delivered,80,86.96
+Deliveries Table (delivery_status),Returned,12,13.04

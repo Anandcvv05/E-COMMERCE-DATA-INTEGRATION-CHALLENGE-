@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,stock_quantity,units_sold,gross_revenue
+PROD105,Cotton Crew Neck T-Shirt,Fashion,UrbanWear,10,54,32346.00
+PROD113,Waterproof Laptop Backpack,Accessories,PackSmart,40,51,112149.00
+PROD109,Stainless Steel Water Bottle,Home & Kitchen,HydroPure,90,49,39151.00
+PROD101,Wireless Bluetooth Headphones,Electronics,SoundCore,15,48,119952.00
+PROD117,Vitamin C Face Serum,Beauty,GlowLab,14,41,28659.00
+PROD106,Slim Fit Denim Jeans,Fashion,DenimCo,65,17,33485.00
+PROD102,Smart Fitness Watch,Electronics,FitPulse,8,16,79984.00
+PROD108,Leather Casual Loafers,Footwear,WalkCraft,35,16,44784.00
+PROD120,Adjustable Dumbbell Set,Sports,IronCore,7,15,82485.00
+PROD107,Running Sports Shoes,Footwear,StridePro,12,15,49485.00

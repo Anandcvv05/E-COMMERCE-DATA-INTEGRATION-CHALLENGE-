@@ -1,0 +1,25 @@
+payment_id,order_id,order_reference,source_system,customer_id,customer_name,payment_date,payment_method,payment_amount,payment_status,order_status
+PAY3106,ORD0113,WEB1113,Website,CUST042,Nikhil Sharma,2026-11-22,Debit Card,21996.00,Failed,Returned
+PAY3007,ORD0007,WEB1007,Website,CUST050,Varun Singh,,Debit Card,14997.00,Failed,Cancelled
+PAY3060,ORD0064,WEB1064,Website,CUST049,Meera Iyer,,Net Banking,8796.00,Failed,Cancelled
+PAY3027,ORD0029,WEB1029,Website,CUST004,Siddharth Iyer,2026-09-03,UPI,8397.00,Failed,Delivered
+PAY3171,ORD0188,MOB2068,Mobile,CUST011,Divya Singh,,Credit Card,6597.00,Failed,Shipped
+PAY3145,ORD0160,MOB2040,Mobile,CUST036,Manish Sharma,,UPI,4998.00,Failed,Delivered
+PAY3164,ORD0180,MOB2060,Mobile,CUST026,Siddharth Singh,,Cash on Delivery,4998.00,Failed,Cancelled
+PAY3014,ORD0015,WEB1015,Website,CUST006,Varun Sharma,,Net Banking,4500.00,Failed,Delivered
+PAY3023,ORD0024,WEB1024,Website,CUST019,Kavya Iyer,,Credit Card,4398.00,Failed,Cancelled
+PAY3040,ORD0043,WEB1043,Website,CUST002,Karan Singh,,Credit Card,3999.00,Failed,Delivered
+PAY3011,ORD0011,WEB1011,Website,CUST028,Varun Iyer,,UPI,2997.00,Failed,Cancelled
+PAY3173,ORD0190,MOB2070,Mobile,CUST021,Isha Sharma,2026-11-14,Cash on Delivery,2499.00,Failed,Cancelled
+PAY3196,ORD0215,MOB2095,Mobile,CUST036,Manish Sharma,,Credit Card,2499.00,Failed,Cancelled
+PAY3080,ORD0085,WEB1085,Website,CUST046,Karan Iyer,2026-11-23,Credit Card,2198.00,Failed,Delivered
+PAY3132,ORD0146,MOB2026,Mobile,CUST021,Isha Sharma,2026-08-16,Net Banking,1797.00,Failed,Delivered
+PAY3184,ORD0202,MOB2082,Mobile,CUST026,Siddharth Singh,2026-08-04,UPI,1598.00,Failed,Delivered
+PAY3179,ORD0196,MOB2076,Mobile,CUST051,Shreya Sharma,,Debit Card,1198.00,Failed,Cancelled
+PAY3001,ORD0001,WEB1001,Website,CUST008,Rohan Singh,2026-07-30,UPI,1169.10,Failed,Delivered
+PAY3067,ORD0071,WEB1071,Website,CUST048,Siddharth Sharma,,Debit Card,999.00,Failed,Returned
+PAY3093,ORD0099,WEB1099,Website,CUST044,Aarav Singh,,Credit Card,998.00,Failed,Shipped
+PAY3119,ORD0132,MOB2012,Mobile,CUST006,Varun Sharma,,UPI,799.00,Failed,Confirmed
+PAY3175,ORD0192,MOB2072,Mobile,CUST031,Sneha Iyer,,Cash on Delivery,799.00,Failed,Cancelled
+PAY3158,ORD0174,MOB2054,Mobile,CUST051,Shreya Sharma,2026-09-14,Debit Card,699.00,Failed,Shipped
+PAY3101,ORD0108,WEB1108,Website,CUST007,Shreya Iyer,,Debit Card,599.00,Failed,Cancelled

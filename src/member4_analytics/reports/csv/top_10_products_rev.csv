@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,order_count,units_sold,total_sales_value,net_active_sales_value
+PROD101,Wireless Bluetooth Headphones,Electronics,SoundCore,24,48,119952.00,89964.00
+PROD113,Waterproof Laptop Backpack,Accessories,PackSmart,24,51,112149.00,85761.00
+PROD120,Adjustable Dumbbell Set,Sports,IronCore,6,15,82485.00,43992.00
+PROD102,Smart Fitness Watch,Electronics,FitPulse,6,16,79984.00,19996.00
+PROD107,Running Sports Shoes,Footwear,StridePro,6,15,49485.00,46186.00
+PROD103,Mechanical Gaming Keyboard,Electronics,KeyForge,6,13,45487.00,34990.00
+PROD108,Leather Casual Loafers,Footwear,WalkCraft,6,16,44784.00,33588.00
+PROD109,Stainless Steel Water Bottle,Home & Kitchen,HydroPure,24,49,39151.00,33558.00
+PROD106,Slim Fit Denim Jeans,Fashion,DenimCo,6,17,33485.00,22091.00
+PROD105,Cotton Crew Neck T-Shirt,Fashion,UrbanWear,24,54,32346.00,27554.00

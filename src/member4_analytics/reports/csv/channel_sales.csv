@@ -1,0 +1,3 @@
+source_system,total_orders,active_orders,total_units_sold,gross_order_value,net_active_order_value,collected_revenue,avg_order_value,gross_value_share_pct
+Website,115,89,264,567938.00,399449.00,348279.80,4938.59,68.42
+Mobile,95,76,192,262108.00,206344.00,184610.80,2759.03,31.58

@@ -1,0 +1,6 @@
+order_status,order_count,order_share_pct
+Delivered,85,40.48
+Shipped,49,23.33
+Confirmed,31,14.76
+Cancelled,30,14.29
+Returned,15,7.14

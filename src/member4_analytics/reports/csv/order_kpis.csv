@@ -1,0 +1,2 @@
+total_orders,website_orders,mobile_orders,completed_delivered_orders,pending_in_progress_orders,confirmed_orders,shipped_orders,cancelled_orders,returned_orders,distinct_known_customers,orders_missing_customer
+210,115,95,85,80,31,49,30,15,51,5

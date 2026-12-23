@@ -1,0 +1,10 @@
+category,total_orders,total_units_sold,gross_sales_value,net_active_sales_value,sales_share_pct
+Electronics,42,92,264908.00,160538.00,31.91
+Accessories,35,78,141522.00,108740.00,17.05
+Sports,12,29,102071.00,63578.00,12.30
+Footwear,12,31,94269.00,79774.00,11.36
+Home & Kitchen,35,70,85630.00,75540.00,10.32
+Fashion,30,71,65831.00,49645.00,7.93
+Beauty,30,53,34647.00,29055.00,4.17
+Grocery,11,26,20774.00,18529.00,2.50
+Unmapped / Invalid Product,2,6,20394.00,20394.00,2.46

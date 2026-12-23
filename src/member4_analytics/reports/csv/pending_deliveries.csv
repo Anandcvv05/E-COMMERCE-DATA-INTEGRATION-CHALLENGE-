@@ -1,0 +1,72 @@
+delivery_id,order_id,order_reference,source_system,order_status,customer_id,customer_name,city,courier_partner,dispatch_date,delivery_date,delivery_status
+DEL4023,ORD0026,WEB1026,Website,Shipped,CUST033,Divya Sharma,Unknown,BlueDart,,,In Transit
+DEL4029,ORD0032,WEB1032,Website,Shipped,CUST025,Pooja Iyer,Mumbai,BlueDart,,,In Transit
+DEL4059,ORD0066,WEB1066,Website,Shipped,CUST013,Riya Iyer,Pune,BlueDart,,,In Transit
+DEL4107,ORD0124,MOB2004,Mobile,Shipped,CUST021,Isha Sharma,Pune,BlueDart,,,In Transit
+DEL4118,ORD0136,MOB2016,Mobile,Shipped,CUST026,Siddharth Singh,Delhi,BlueDart,,,In Transit
+DEL4163,ORD0186,MOB2066,Mobile,Shipped,CUST001,Priya Iyer,Mumbai,BlueDart,2026-11-03,,In Transit
+DEL4179,ORD0204,MOB2084,Mobile,Shipped,CUST036,Manish Sharma,Chennai,BlueDart,,,In Transit
+DEL4081,ORD0090,WEB1090,Website,Shipped,CUST031,Sneha Iyer,Ahmedabad,Delhivery,,,In Transit
+DEL4110,ORD0127,MOB2007,Mobile,Shipped,CUST036,Manish Sharma,Chennai,Delhivery,,,In Transit
+DEL4125,ORD0144,MOB2024,Mobile,Shipped,CUST011,Divya Singh,Hyderabad,Delhivery,,,In Transit
+DEL4129,ORD0148,MOB2028,Mobile,Shipped,CUST031,Sneha Iyer,Ahmedabad,Delhivery,,,In Transit
+DEL4135,ORD0155,MOB2035,Mobile,Shipped,CUST011,Divya Singh,Hyderabad,Delhivery,,,In Transit
+DEL4156,ORD0178,MOB2058,Mobile,Shipped,CUST016,Vikram Iyer,Bengaluru,Delhivery,2026-10-16,,In Transit
+DEL4038,ORD0042,WEB1042,Website,Shipped,CUST045,Priya Sharma,Pune,DTDC,,,In Transit
+DEL4048,ORD0053,WEB1053,Website,Shipped,CUST022,Aarav Iyer,Kolkata,DTDC,2026-10-25,,In Transit
+DEL4056,ORD0062,WEB1062,Website,Shipped,CUST035,Riya Singh,Hyderabad,DTDC,,,In Transit
+DEL4069,ORD0077,WEB1077,Website,Shipped,CUST040,Rahul Iyer,Bengaluru,DTDC,2026-11-21,,In Transit
+DEL4079,ORD0088,WEB1088,Website,Shipped,CUST017,Neha Singh,Mumbai,DTDC,,,In Transit
+DEL4090,ORD0100,WEB1100,Website,Shipped,CUST001,Priya Iyer,Mumbai,DTDC,,,In Transit
+DEL4169,ORD0193,MOB2073,Mobile,Shipped,CUST036,Manish Sharma,Chennai,DTDC,,,In Transit
+DEL4174,ORD0198,MOB2078,Mobile,Shipped,CUST006,Varun Sharma,Kolkata,DTDC,2026-07-15,,In Transit
+DEL4176,ORD0201,MOB2081,Mobile,Shipped,CUST021,Isha Sharma,Pune,DTDC,,,In Transit
+DEL4005,ORD0006,WEB1006,Website,Shipped,CUST043,Isha Iyer,Hyderabad,Ecom Express,,,In Transit
+DEL4025,ORD0028,WEB1028,Website,Shipped,,Unknown / Missing,Unknown,Ecom Express,,,In Transit
+DEL4055,ORD0061,WEB1061,Website,Shipped,CUST028,Varun Iyer,Chennai,Ecom Express,2026-11-25,,In Transit
+DEL4089,ORD0099,WEB1099,Website,Shipped,CUST044,Aarav Singh,Chennai,Ecom Express,,,In Transit
+DEL4092,ORD0102,WEB1102,Website,Shipped,CUST015,Ananya Sharma,Ahmedabad,Ecom Express,,,In Transit
+DEL4100,ORD0111,WEB1111,Website,Shipped,CUST028,Varun Iyer,Chennai,Ecom Express,,,In Transit
+DEL4108,ORD0125,MOB2005,Mobile,Shipped,CUST026,Siddharth Singh,Delhi,Ecom Express,,,In Transit
+DEL4141,ORD0162,MOB2042,Mobile,Shipped,CUST046,Karan Iyer,Kolkata,Ecom Express,2026-07-29,,In Transit
+DEL4145,ORD0166,MOB2046,Mobile,Shipped,CUST011,Divya Singh,Hyderabad,Ecom Express,2026-11-22,,In Transit
+DEL4149,ORD0171,MOB2051,Mobile,Shipped,CUST036,Manish Sharma,Chennai,Ecom Express,,,In Transit
+DEL4152,ORD0174,MOB2054,Mobile,Shipped,CUST051,Shreya Sharma,Hyderabad,Ecom Express,2026-09-13,,In Transit
+DEL4165,ORD0188,MOB2068,Mobile,Shipped,CUST011,Divya Singh,Hyderabad,Ecom Express,,,In Transit
+DEL4171,ORD0195,MOB2075,Mobile,Shipped,CUST046,Karan Iyer,Kolkata,Ecom Express,,,In Transit
+DEL4008,ORD0009,WEB1009,Website,Shipped,CUST014,Manish Singh,Kolkata,Xpressbees,2026-09-27,,In Transit
+DEL4034,ORD0038,WEB1038,Website,Shipped,CUST017,Neha Singh,Mumbai,Xpressbees,,,In Transit
+DEL4044,ORD0049,WEB1049,Website,Shipped,CUST044,Aarav Singh,Chennai,Xpressbees,2026-10-31,,In Transit
+DEL4091,ORD0101,WEB1101,Website,Shipped,CUST008,Rohan Singh,Bengaluru,Xpressbees,2026-08-24,,In Transit
+DEL4105,ORD0122,MOB2002,Mobile,Shipped,CUST011,Divya Singh,Hyderabad,Xpressbees,2026-09-03,,In Transit
+DEL4113,ORD0131,MOB2011,Mobile,Shipped,CUST001,Priya Iyer,Mumbai,Xpressbees,,,In Transit
+DEL4155,ORD0177,MOB2057,Mobile,Shipped,CUST011,Divya Singh,Hyderabad,Xpressbees,,,In Transit
+DEL4040,ORD0044,WEB1044,Website,Confirmed,CUST009,Sneha Sharma,Mumbai,BlueDart,,,Pending
+DEL4043,ORD0048,WEB1048,Website,Confirmed,CUST037,Ananya Iyer,Pune,BlueDart,,,Pending
+DEL4114,ORD0132,MOB2012,Mobile,Confirmed,CUST006,Varun Sharma,Kolkata,BlueDart,,,Pending
+DEL4132,ORD0152,MOB2032,Mobile,Confirmed,CUST051,Shreya Sharma,Hyderabad,BlueDart,,,Pending
+DEL4153,ORD0175,MOB2055,Mobile,Confirmed,CUST001,Priya Iyer,Mumbai,BlueDart,,,Pending
+DEL4157,ORD0179,MOB2059,Mobile,Confirmed,CUST021,Isha Sharma,Pune,BlueDart,,,Pending
+DEL4002,ORD0002,WEB1002,Website,Confirmed,CUST015,Ananya Sharma,Ahmedabad,Delhivery,,,Pending
+DEL4051,ORD0057,WEB1057,Website,Confirmed,CUST050,Varun Singh,Delhi,Delhivery,2026-07-17,,Pending
+DEL4060,ORD0067,WEB1067,Website,Confirmed,CUST020,Nikhil Singh,Chennai,Delhivery,,,Pending
+DEL4158,ORD0181,MOB2061,Mobile,Confirmed,CUST031,Sneha Iyer,Ahmedabad,Delhivery,,,Pending
+DEL4167,ORD0191,MOB2071,Mobile,Confirmed,CUST026,Siddharth Singh,Delhi,Delhivery,,,Pending
+DEL4028,ORD0031,WEB1031,Website,Confirmed,CUST018,Rahul Sharma,Delhi,DTDC,,,Pending
+DEL4035,ORD0039,WEB1039,Website,Confirmed,CUST024,Karan Sharma,Bengaluru,DTDC,,,Pending
+DEL4041,ORD0046,WEB1046,Website,Confirmed,CUST023,Priya Singh,Ahmedabad,DTDC,,,Pending
+DEL4063,ORD0070,WEB1070,Website,Confirmed,CUST041,Kavya Singh,Mumbai,DTDC,,,Pending
+DEL4083,ORD0092,WEB1092,Website,Confirmed,CUST045,Priya Sharma,Pune,DTDC,,,Pending
+DEL4109,ORD0126,MOB2006,Mobile,Confirmed,CUST031,Sneha Iyer,Ahmedabad,DTDC,2026-08-29,,Pending
+DEL4175,ORD0199,MOB2079,Mobile,Confirmed,CUST011,Divya Singh,Hyderabad,DTDC,,,Pending
+DEL4049,ORD0054,WEB1054,Website,Confirmed,CUST029,Shreya Singh,Pune,Ecom Express,,,Pending
+DEL4073,ORD0081,WEB1081,Website,Confirmed,CUST018,Rahul Sharma,Delhi,Ecom Express,2026-11-07,,Pending
+DEL4084,ORD0093,WEB1093,Website,Confirmed,CUST002,Karan Singh,Delhi,Ecom Express,2026-08-25,,Pending
+DEL4094,ORD0104,WEB1104,Website,Confirmed,CUST029,Shreya Singh,Pune,Ecom Express,,,Pending
+DEL4136,ORD0156,MOB2036,Mobile,Confirmed,CUST016,Vikram Iyer,Bengaluru,Ecom Express,,,Pending
+DEL4151,ORD0173,MOB2053,Mobile,Confirmed,CUST046,Karan Iyer,Kolkata,Ecom Express,,,Pending
+DEL4181,ORD0206,MOB2086,Mobile,Confirmed,CUST046,Karan Iyer,Kolkata,Ecom Express,2026-07-29,,Pending
+DEL4004,ORD0004,WEB1004,Website,Confirmed,CUST029,Shreya Singh,Pune,Xpressbees,,,Pending
+DEL4052,ORD0058,WEB1058,Website,Confirmed,CUST007,Shreya Iyer,Ahmedabad,Xpressbees,,,Pending
+DEL4076,ORD0084,WEB1084,Website,Confirmed,CUST039,Neha Sharma,Ahmedabad,Xpressbees,,,Pending
+DEL4142,ORD0163,MOB2043,Mobile,Confirmed,CUST051,Shreya Sharma,Hyderabad,Xpressbees,,,Pending

@@ -1,0 +1,31 @@
+order_id,source_order_id,source_system,customer_id,customer_name,order_date,order_status,order_amount,success_paid_amount,payment_statuses,delivery_statuses
+ORD0007,WEB1007,Website,CUST050,Varun Singh,,Cancelled,14997.00,0.00,Failed,Cancelled
+ORD0010,WEB1010,Website,CUST021,Isha Sharma,,Cancelled,1499.00,1499.00,Success,Delivered
+ORD0011,WEB1011,Website,CUST028,Varun Iyer,,Cancelled,2997.00,0.00,Failed,Cancelled
+ORD0017,WEB1017,Website,CUST020,Nikhil Singh,2026-07-21,Cancelled,2398.00,0.00,Refunded,Cancelled
+ORD0024,WEB1024,Website,CUST019,Kavya Iyer,,Cancelled,4398.00,0.00,Failed,Cancelled
+ORD0027,WEB1027,Website,CUST040,Rahul Iyer,2026-05-11,Cancelled,19996.00,0.00,No Payment Record,Cancelled
+ORD0041,WEB1041,Website,CUST038,Vikram Singh,2026-07-28,Cancelled,3897.00,0.00,Refunded,Cancelled
+ORD0052,WEB1052,Website,CUST015,Ananya Sharma,,Cancelled,2796.00,0.00,Refunded,Cancelled
+ORD0064,WEB1064,Website,CUST049,Meera Iyer,,Cancelled,8796.00,0.00,Failed,Cancelled
+ORD0069,WEB1069,Website,CUST034,Arjun Iyer,2026-07-20,Cancelled,11196.00,0.00,Refunded,Cancelled
+ORD0073,WEB1073,Website,CUST012,Arjun Sharma,2026-11-01,Cancelled,10998.00,0.00,Refunded,Cancelled
+ORD0082,WEB1082,Website,CUST025,Pooja Iyer,,Cancelled,3299.00,0.00,Refunded,Cancelled
+ORD0094,WEB1094,Website,CUST009,Sneha Sharma,,Cancelled,3499.00,0.00,Refunded,Cancelled
+ORD0108,WEB1108,Website,CUST007,Shreya Iyer,,Cancelled,599.00,0.00,Failed,Cancelled
+ORD0114,WEB1114,Website,CUST049,Meera Iyer,,Cancelled,6998.00,0.00,Refunded,Cancelled
+ORD0121,MOB2001,Mobile,CUST006,Varun Sharma,,Cancelled,1198.00,0.00,Refunded,Cancelled
+ORD0123,MOB2003,Mobile,CUST016,Vikram Iyer,2026-07-28,Cancelled,4398.00,0.00,Refunded,Cancelled
+ORD0141,MOB2021,Mobile,CUST051,Shreya Sharma,2026-01-08,Cancelled,1797.00,0.00,Refunded,Cancelled
+ORD0147,MOB2027,Mobile,CUST026,Siddharth Singh,2026-10-12,Cancelled,2397.00,0.00,Refunded,Cancelled
+ORD0150,MOB2030,Mobile,CUST041,Kavya Singh,,Cancelled,4998.00,4998.00,Success,No Delivery Record
+ORD0154,MOB2034,Mobile,CUST006,Varun Sharma,,Cancelled,699.00,0.00,Refunded,Cancelled
+ORD0167,MOB2047,Mobile,CUST016,Vikram Iyer,2026-10-22,Cancelled,2397.00,0.00,No Payment Record,Cancelled
+ORD0168,MOB2048,Mobile,CUST021,Isha Sharma,,Cancelled,4398.00,0.00,Refunded,Cancelled
+ORD0169,MOB2049,Mobile,CUST026,Siddharth Singh,,Cancelled,1398.00,0.00,Refunded,Cancelled
+ORD0180,MOB2060,Mobile,CUST026,Siddharth Singh,,Cancelled,4998.00,0.00,Failed,No Delivery Record
+ORD0185,MOB2065,Mobile,CUST051,Shreya Sharma,,Cancelled,7497.00,0.00,Refunded,Cancelled
+ORD0190,MOB2070,Mobile,CUST021,Isha Sharma,,Cancelled,2499.00,0.00,Failed,No Delivery Record
+ORD0192,MOB2072,Mobile,CUST031,Sneha Iyer,,Cancelled,799.00,0.00,Failed,Cancelled
+ORD0196,MOB2076,Mobile,CUST051,Shreya Sharma,,Cancelled,1198.00,0.00,Failed,Cancelled
+ORD0215,MOB2095,Mobile,CUST036,Manish Sharma,2026-09-26,Cancelled,2499.00,0.00,Failed,Cancelled

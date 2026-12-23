@@ -1,0 +1,6 @@
+delivery_status,delivery_count,delivery_share_pct
+Delivered,80,42.33
+In Transit,42,22.22
+Pending,29,15.34
+Cancelled,26,13.76
+Returned,12,6.35

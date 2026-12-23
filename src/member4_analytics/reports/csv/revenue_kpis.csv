@@ -1,0 +1,2 @@
+total_orders,gross_valid_order_value,net_active_order_value,gross_aov,active_aov,matched_success_revenue,orphan_success_payments,total_success_payments_all,refunded_amount,flagged_negative_item_amount
+210,830046.00,605793.00,3952.60,3671.47,532890.60,6396.00,539286.60,68863.00,-599.00
