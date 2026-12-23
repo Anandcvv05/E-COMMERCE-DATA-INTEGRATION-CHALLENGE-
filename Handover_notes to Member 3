@@ -1,0 +1,250 @@
+# HANDOVER NOTES – MEMBER 2 TO MEMBER 3
+
+## E-Commerce Data Integration Challenge
+
+**From:** Member 2 – Python Developer  
+**To:** Member 3 – MySQL Database Developer  
+**Project:** E-Commerce Data Integration Challenge
+
+---
+
+## 1. Introduction
+
+Member 2 was responsible for data cleaning, transformation, validation and data-quality reporting.
+
+The source and unified datasets received from Member 1 were processed using Python and Pandas.
+
+The cleaned datasets and validation reports are now available in the GitHub repository for Member 3 to use during database development.
+
+The primary objective is to provide structured and consistent datasets for MySQL database creation and data loading.
+
+## 2. GitHub Folder Locations
+
+Member 3 can access the deliverables using the following repository structure:
+
+```text
+E-COMMERCE-DATA-INTEGRATION-CHALLENGE/
+│
+├── data/
+│   ├── raw/
+│   ├── mapping/
+│   ├── integrated/
+│   │
+│   ├── cleaned/
+│   │   ├── unified_orders.csv
+│   │   ├── website_orders.csv
+│   │   ├── mobile_orders.csv
+│   │   ├── customer_master.csv
+│   │   ├── product_master.csv
+│   │   ├── product_id_mapping.csv
+│   │   ├── payment_transactions.csv
+│   │   └── delivery_information.csv
+│   │
+│   └── rejected/
+│       ├── website_orders_duplicates.csv
+│       └── mobile_orders_duplicates.csv
+│
+├── src/
+│   └── member2_cleaning/
+│       ├── main.py
+│       ├── cleaning.py
+│       ├── validation.py
+│       ├── quality_report.py
+│       └── README.md
+│
+└── reports/
+    └── member2/
+        ├── Final_Data_Quality_Report.xlsx
+        ├── data_profiling_report.csv
+        ├── validation_summary.csv
+        ├── final_dataset_quality.csv
+        ├── final_quality_summary.csv
+        ├── invalid_customers.csv
+        ├── invalid_products.csv
+        ├── invalid_product_mapping.csv
+        ├── invalid_order_amounts.csv
+        ├── missing_payments.csv
+        ├── payment_validation.csv
+        ├── missing_deliveries.csv
+        ├── orphan_payments.csv
+        ├── ambiguous_payments.csv
+        └── ambiguous_deliveries.csv
+```
+
+## 3. Cleaned Datasets Provided
+
+The following eight datasets are available in `data/cleaned/`.
+
+| Dataset | Purpose |
+|---|---|
+| unified_orders.csv | Consolidated e-commerce order records |
+| website_orders.csv | Website order transactions |
+| mobile_orders.csv | Mobile application orders |
+| customer_master.csv | Customer master information |
+| product_master.csv | Product master information |
+| product_id_mapping.csv | Product ID and item code mapping |
+| payment_transactions.csv | Payment transaction details |
+| delivery_information.csv | Delivery and shipment details |
+
+These datasets are the primary inputs for database development.
+
+## 4. Data Cleaning Performed
+
+The following operations were performed:
+
+1. Removed exact duplicate records.
+2. Preserved removed duplicate records in the rejected folder.
+3. Standardised mobile number formats.
+4. Standardised date formats.
+5. Converted price and quantity columns into numeric formats.
+6. Handled invalid numeric values through conversion and validation.
+7. Generated cleaned CSV datasets.
+
+### Duplicate Records Removed
+
+| Dataset | Duplicates Removed |
+|---|---:|
+| Website Orders | 5 |
+| Mobile Orders | 5 |
+| Other datasets | 0 |
+| Total | 10 |
+
+## 5. Data Validation Results
+
+The validation process identified the following issues:
+
+| Validation Check | Identified Records |
+|---|---:|
+| Invalid Customer References | 5 |
+| Invalid Product References | 2 |
+| Invalid Product Mappings | 1 |
+| Invalid Order Amounts | 1 |
+| Missing Payment Records | 24 |
+| Payment Mismatches | 11 |
+| Missing Delivery Records | 31 |
+| Orphan Payments | 4 |
+
+Additional ambiguous payment and delivery references were also identified.
+
+**Important:** These are validation findings, not necessarily records that must all be deleted. Please refer to the individual CSV reports before deciding how to handle them.
+
+## 6. Instructions for Member 3
+
+### A. Database Creation
+
+Create the required MySQL database and tables according to the project requirements.
+
+Suggested tables:
+
+- Customers
+- Products
+- Orders
+- Payments
+- Deliveries
+
+### B. Primary and Foreign Keys
+
+Establish appropriate primary and foreign key relationships.
+
+Suggested relationships:
+
+- Customers → Orders
+- Products → Orders
+- Orders → Payments
+- Orders → Deliveries
+
+Use the actual column names and uniqueness characteristics in the supplied datasets when defining these relationships.
+
+### C. Data Loading
+
+Load the cleaned datasets from:
+
+```text
+data/cleaned/
+```
+
+Do not load rejected duplicate records into the production tables.
+
+### D. Handling Invalid Records
+
+Before inserting records, review the validation reports in:
+
+```text
+reports/member2/
+```
+
+Pay special attention to:
+
+- Invalid customer references.
+- Invalid product references.
+- Invalid product mappings.
+- Missing payments.
+- Payment mismatches.
+- Missing deliveries.
+- Orphan payments.
+- Ambiguous payment and delivery references.
+
+Keep unresolved records separate until their correct references or business treatment are confirmed.
+
+### E. Data Integrity
+
+Apply appropriate database constraints:
+
+- PRIMARY KEY
+- FOREIGN KEY
+- NOT NULL
+- UNIQUE
+- CHECK
+
+Avoid enforcing constraints that would silently reject legitimate incomplete records without documenting their treatment.
+
+## 7. Important Notes for Member 3
+
+1. Use `data/cleaned/` as the primary source for loading processed data.
+2. Do not modify the original raw datasets.
+3. Do not load duplicate records from `data/rejected/`.
+4. Review the validation reports before loading records with missing or invalid references.
+5. Check date and numeric column types during MySQL table creation.
+6. Preserve the original order identifiers and unified order identifiers.
+7. Do not assume every payment or delivery reference is uniquely matched.
+8. Coordinate with Member 2 if any unresolved data-quality issue requires clarification.
+
+## 8. Deliverables from Member 2
+
+The following items have been handed over:
+
+- Four Python scripts.
+- Eight cleaned datasets.
+- Rejected duplicate datasets.
+- Customer and product validation reports.
+- Payment validation reports.
+- Delivery validation reports.
+- Consolidated Excel data-quality report.
+- Python implementation README.
+
+## 9. Expected Next Steps
+
+Member 3 can now proceed with:
+
+1. Designing the MySQL database schema.
+2. Creating tables and relationships.
+3. Defining primary and foreign keys.
+4. Loading the cleaned datasets.
+5. Handling invalid and incomplete references appropriately.
+6. Executing SQL queries to verify data integrity.
+7. Preparing database implementation deliverables for Member 4.
+
+---
+
+## 10. Final Handover Statement
+
+The data cleaning, transformation and validation activities assigned to Member 2 have been completed, and the corresponding datasets and reports have been uploaded to the team's GitHub repository.
+
+Member 3 can use these deliverables as the starting point for database development.
+
+For any clarification regarding the cleaning logic, validation findings or rejected records, coordinate with Member 2.
+
+**Handover Status:** Completed
+
+**From:** Member 2 – Python Developer  
+**To:** Member 3 – MySQL Database Developer
