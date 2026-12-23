@@ -157,7 +157,7 @@ def test_connection(include_database: bool = False) -> dict:
     try:
         cursor.execute(
             "SELECT VERSION() AS mysql_version, "
-            "CURRENT_USER() AS current_user, "
+            "CURRENT_USER() AS connected_user, "
             "DATABASE() AS current_database"
         )
         return cursor.fetchone()

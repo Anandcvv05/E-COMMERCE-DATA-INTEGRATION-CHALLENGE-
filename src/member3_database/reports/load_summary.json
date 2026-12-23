@@ -1,0 +1,52 @@
+{
+  "database": "ShopSphere_Ecommerce_DB",
+  "loaded_at": "2026-12-23T11:29:38",
+  "tables": {
+    "Customers": {
+      "source_file": "customer_master.csv",
+      "source_rows": 60,
+      "prepared_rows": 60,
+      "rejected_rows": 0,
+      "db_row_count": 60
+    },
+    "Products": {
+      "source_file": "product_master.csv",
+      "source_rows": 20,
+      "prepared_rows": 20,
+      "rejected_rows": 0,
+      "db_row_count": 20
+    },
+    "Orders": {
+      "source_file": "unified_orders.csv",
+      "source_rows": 220,
+      "prepared_rows": 210,
+      "rejected_rows": 10,
+      "db_row_count": 210
+    },
+    "Order_Items": {
+      "source_file": "unified_orders.csv",
+      "source_rows": 210,
+      "prepared_rows": 210,
+      "rejected_rows": 0,
+      "db_row_count": 210
+    },
+    "Payments": {
+      "source_file": "payment_transactions.csv",
+      "source_rows": 200,
+      "prepared_rows": 200,
+      "rejected_rows": 0,
+      "orphan_preserved": 4,
+      "db_row_count": 200
+    },
+    "Deliveries": {
+      "source_file": "delivery_information.csv",
+      "source_rows": 189,
+      "prepared_rows": 189,
+      "rejected_rows": 0,
+      "orphan_preserved": 0,
+      "db_row_count": 189
+    }
+  },
+  "flagged_issue_count": 22,
+  "flagged_issues_file": "flagged_and_rejected_records.csv"
+}

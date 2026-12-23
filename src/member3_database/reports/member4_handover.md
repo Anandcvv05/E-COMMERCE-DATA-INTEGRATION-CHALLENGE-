@@ -12,8 +12,10 @@
 - **DBMS:** MySQL 8.0+ (`InnoDB`, `utf8mb4` / `utf8mb4_0900_ai_ci`)
 - **Schema & View Scripts:** `src/member3_database/` (`create_database.py`, `schema.sql`, `business_views.sql`, `reconciliation_queries.sql`)
 - **Current Execution Status:**
-  - All DDL, indexes, loader scripts, validation scripts, 17 business views, 6 reconciliation views, and 1 executive summary view are **built and pre-flight verified** (SQL parsing, Python helpers, and dry-run loader counts checked).
-  - **Pending local step:** Add your local MySQL password to `src/member3_database/.env`, then run `create_database.py`, `load_data.py`, and `validation.py` to populate and validate the live MySQL instance before connecting Power BI / Excel.
+  - **LIVE & VERIFIED on MySQL `8.0.46`** (`127.0.0.1:3306`).
+  - Database created, all 6 tables, 5 foreign keys, 26 non-duplicate indexes, and 24 SQL views deployed cleanly.
+  - Member 2's actual `data/cleaned/` CSVs loaded twice (`load_data.py`) confirming **zero duplicates on re-run**.
+  - `validation.py`, `indexes.sql`, `database_validation.sql`, and `reconciliation_queries.sql` all passed live (24/24 views PASS, 0 duplicate PK/UNIQUE violations, 0 invalid non-NULL FKs).
 
 ---
 
@@ -55,11 +57,11 @@ conn.close()
 
 ---
 
-## 3. Six Table Structures & Expected Imported Counts
+## 3. Six Table Structures & Actual Imported Counts
 
-*(Counts verified from Member 2's actual `data/cleaned/` CSVs; confirm live counts after running `validation.py`.)*
+*(Live counts verified directly from MySQL `8.0.46` after loading Member 2's `data/cleaned/` CSVs — see [database_validation_report.md](database_validation_report.md).)*
 
-| Table | Source CSV (`data/cleaned/`) | Expected Rows | Primary Key | Key Columns |
+| Table | Source CSV (`data/cleaned/`) | Actual Rows | Primary Key | Key Columns |
 |---|---|---:|---|---|
 | `Customers` | `customer_master.csv` | **60** | `customer_id` | `customer_id`, `customer_name`, `email`, `mobile_number`, `city`, `registration_date` |
 | `Products` | `product_master.csv` | **20** | `product_id` | `product_id`, `product_name`, `category`, `brand`, `unit_price`, `stock_quantity` |
@@ -113,7 +115,7 @@ Every order-level revenue view pre-aggregates `Order_Items` and `Payments` separ
 
 ### Reconciliation Views (6 + Summary)
 
-| View Name | Discrepancy Identified | Expected Count (Pre-Flight) |
+| View Name | Discrepancy Identified | Live Count |
 |---|---|---:|
 | `vw_recon_orders_without_payments` | Orders with zero payment records | 14 |
 | `vw_recon_orphan_payments` | Payments with `order_id IS NULL` (`WEB9991`–`WEB9994`) | 4 |
@@ -130,7 +132,7 @@ Run standalone copies of all reconciliation & audit queries via `src/member3_dat
 ## 6. Known Data-Quality Issues to Highlight in Your Dashboard
 
 1. **Duplicate `source_order_id`s removed on load (10 rows):** `data/cleaned/unified_orders.csv` still contained 10 duplicate pairs; `load_data.py` deduplicates cleanly on `source_order_id` (resulting in **115 Website + 95 Mobile = 210 unique orders**) and logs rejected rows to `reports/rejected_order_duplicates.csv`.
-2. **Missing Dates & Mobile Numbers (Upstream Member 2 Issue):** `data/cleaned/` contains many `NULL` dates (`registration_date`: 38/60, `order_date`: 143/220, `payment_date`: 149/200, `dispatch_date`: 147/189, `delivery_date`: 161/189) and 12 `NULL` customer `mobile_number`s due to Member 2's `cleaning.py` parsing mixed formats without `format="mixed"` and not stripping leading `0` on 11-digit mobiles. Dashboard time-series charts should note this (or show the `'Unknown (Missing Date)'` bucket from `vw_monthly_revenue` / `vw_daily_revenue`)!
+2. **Missing Dates & Mobile Numbers (Upstream Member 2 Issue):** `data/cleaned/` contains many `NULL` dates (`registration_date`: 38/60, `order_date`: 137/210 in `Orders` [143/220 in CSV], `payment_date`: 149/200, `dispatch_date`: 147/189, `delivery_date`: 161/189) and 12 `NULL` customer `mobile_number`s due to Member 2's `cleaning.py` parsing mixed formats without `format="mixed"` and not stripping leading `0` on 11-digit mobiles. Dashboard time-series charts should note this (or show the `'Unknown (Missing Date)'` bucket from `vw_monthly_revenue` / `vw_daily_revenue`)!
 3. **Preserved Business Anomalies (Do NOT silently drop):**
    - `ORD0088` (`WEB1088`): `quantity = -1` (line_amount `₹-599.00`), while customer paid `₹1,797.00` (3 × `₹599.00`).
    - `ORD0063` (`WEB1063`, `PROD999`) & `ORD0178` (`MOB2058`, `ITEM999`): `product_id = NULL`, `source_product_code` preserved.
@@ -157,9 +159,10 @@ SELECT * FROM vw_city_wise_sales;
 SELECT * FROM vw_recon_summary;
 ```
 
-**Expected Pre-Flight Headline Numbers (once loaded from current `data/cleaned/`):**
-- Total Orders: **210** (Website: **115** / Mobile: **95**)
-- Gross Valid Order Value (`qty > 0`): **₹8,30,046.00** (Website: ₹5,67,938.00 / Mobile: ₹2,62,108.00)
+**Live Verified Headline Numbers (MySQL `8.0.46`):**
+- Total Orders: **210** (Website: **115** / Mobile: **95**; Distinct Known Customers: **51**)
+- Gross Valid Order Value (`qty > 0`): **₹8,30,046.00** (Website: ₹5,67,938.00 [68.42%] / Mobile: ₹2,62,108.00 [31.58%])
 - Net Active Order Value (excl. Cancelled/Returned): **₹6,05,793.00**
 - Collected Matched Revenue (`Success` payments): **₹5,32,890.60** (+ ₹6,396.00 orphan success payments = **₹5,39,286.60** total)
 - Refunded Matched Amount: **₹68,863.00**
+- Flagged Negative Line-Item Amount (`ORD0088`): **₹-599.00**

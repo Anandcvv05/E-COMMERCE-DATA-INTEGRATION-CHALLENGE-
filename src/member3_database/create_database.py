@@ -34,7 +34,7 @@ def main() -> int:
         logger.info(
             "Connected | MySQL %s | user=%s",
             info["mysql_version"],
-            info["current_user"],
+            info["connected_user"],
         )
     except Exception as exc:
         logger.error("Failed to connect to MySQL: %s", exc)
